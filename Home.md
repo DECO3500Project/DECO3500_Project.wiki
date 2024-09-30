@@ -38,6 +38,8 @@ How can we help international students connect with each other through mutual le
 
 ## Survey and Finding
 
+![Survey results](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/Survey%20-%20Data%20Insights.pdf)
+
 ## Observation
 
 ## Interviews
@@ -48,7 +50,7 @@ How can we help international students connect with each other through mutual le
 
 ## Storyboards
 
-
+![](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/Storyboard.png)
 
 # User testings
 
