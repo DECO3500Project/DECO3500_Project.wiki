@@ -48,7 +48,7 @@ Cooking contexts: detect users’ movement/task or physical location, scenario
 
 ## Survey and Findings
 
-![Survey Question](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/1-User%20Research%20Standup/Interview%20Questions.jpg)
+
 
 ![Survey Finding](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/1-User%20Research%20Standup/Survey%20Data%20Insights.jpg)
 
@@ -59,10 +59,12 @@ We did two observations in different environments, Uq res and a house kitchen.
 
 ## Interviews
 
+![Survey Question](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/1-User%20Research%20Standup/Interview%20Questions.jpg)
+
 ![Interview_Affinity Diagram & Raw Insights](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/1-User%20Research%20Standup/Affinity%20Diagram.jpg)
 
 
-
+## 
 
 
 ## Storyboards
