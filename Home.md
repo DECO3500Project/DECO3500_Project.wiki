@@ -1,6 +1,6 @@
 Welcome to the DECO3500_Project wiki!
 
-[Start Up on Week 9](https://github.com/DECO3500Project/DECO3500_Project/wiki/Start-up-on-week-9)
+[Start Up on Week 9](https://github.com/DECO3500Project/DECO3500_Project/wiki/Stand%E2%80%90up-on-week-9)
 
 
 
