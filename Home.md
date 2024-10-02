@@ -4,11 +4,3 @@ Welcome to the DECO3500_Project wiki!
 
 
 
-# Stand up 2
-# User testings
-
-
-# Prototype
-
-
-
