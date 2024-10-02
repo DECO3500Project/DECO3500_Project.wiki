@@ -26,7 +26,6 @@ To overcome cultural barriers, foster connections, and provide a sense of belong
 * Skills and Experiences: Culinary proficiency; Communication； Collaboration; Adaptability; Health & Nutrition Awareness; Budget management
 * Priorities: Learning cooking skills or food culture; Communication; Collaboration (orders to be explored)
 
-![](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/User%20Flow.png)
 
 ## Design Opportunities
 **How can we help international students connect with each other through mutual learning in the kitchen?**
