@@ -23,27 +23,25 @@ To overcome cultural barriers, foster connections, and provide a sense of belong
 **International students who live in shared accommodation**
 
 * Values: Social; Tastey; Sense of belonging; Efficiency; Health; Cost-effective
-* Skills and Experiences: Culinary proficiency; Communication； Collaboration; Adaptability; Health & Nutrition Awareness; Budget management
-* Priorities: Learning cooking skills or food culture; Communication; Collaboration (orders to be explored)
+* Skills and Experiences: Culinary proficiency; Communication; Collaboration; Adaptability; Health & Nutrition Awareness; Budget management
+* Priorities: Learning cooking skills or food culture; Social and Communication; Collaboration
 
 
 ## Design Opportunities
-**How can we help international students connect with each other through mutual learning in the kitchen?**
 
 Our goal is to help international students communicate without stress or anxiety, enabling them to interact naturally with each other, just as they would with their families. We observed that students would like to share their cooking experiences and desire to build a sense of interconnection, thereby strengthening the emotional bonds between each other.
-We aim to create an environment where students can improve their cooking skills while sharing their cultural experiences and cooking habits. 
 
-**How to achieve this?**
+We aim to provide an immersive environment where students can enhance their cooking skills while sharing cultural experiences and habits. Users collaborate through a shared screen and wearable devices, with the system detecting hand movements and other inputs, such as voice input, kitchen tool tags, and exchanging physical locations. Then the system provides visual feedback on the shared screen, while offering both visual and haptic feedback through the wrist-worn devices.
 
-Create an environment where international students can naturally and stress-free share cooking experiences, improve their skills, and build emotional connections by exchanging cultural or family habits.
 
-**In what ways can users interact?**
+## Inspiration/Mood Boards
 
-Natural User Interface & multimodality input: gestures; body movements, voice input; visual output
-Cooking contexts: detect users’ movement/task or physical location, scenario
+
 
 
 # User Research
+
+
 
 ## Survey and Findings
 
@@ -58,7 +56,7 @@ We did two observations in different environments, Uq res and a house kitchen.
 
 ## Interviews
 
-![Survey Question](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/1-User%20Research%20Standup/Interview%20Questions.jpg)
+![Interview Question](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/1-User%20Research%20Standup/Interview%20Questions.jpg)
 
 ![Interview_Affinity Diagram & Raw Insights](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/1-User%20Research%20Standup/Affinity%20Diagram.jpg)
 
