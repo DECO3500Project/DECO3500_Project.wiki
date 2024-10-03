@@ -1,0 +1,1 @@
+[Stand up on week 10](https://github.com/DECO3500Project/DECO3500_Project/wiki/Stand-up-on-the-week-10)
