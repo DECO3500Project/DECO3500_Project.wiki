@@ -8,7 +8,7 @@ Our design focuses on mutual learning through collaborative cooking among intern
 # 4. Process
 
 ## 4.1 Design Proposal (Initial User Research & The initial 2 concept) - W1~6
-Initially, we defined the target users as international students who lived in shared accommodations. By conducting over 20 papers (https://docs.google.com/document/d/1nVxPp8HwMlmayA6rUpZWVH7A4CMphOY4I2J5DmHfFhI/edit?usp=sharing and ) and 4 user interviews **(images and transcript)**, we understand that the kitchen located in an international student-shared accommodation, apartment, and house has limited space and a fixed layout. And also, we identified several common challenges: 
+Initially, we defined the target users as international students who lived in shared accommodations. By conducting [over 20 papers and 4 user interviews](https://drive.google.com/drive/folders/1hFFk7p6zd4gA_ObcQmU9RsUkSoskjztf?usp=sharing), we understand that the kitchen located in an international student-shared accommodation, apartment, and house has limited space and a fixed layout. And also, we identified several common challenges: 
 * Cultural and language barriers
 * Cooking as a Burden for Novice Cooks
 * Differences in Cooking Skills and Dietary Preferences
