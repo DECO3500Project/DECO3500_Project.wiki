@@ -1,3 +1,4 @@
+**Please refer to [prototype video](https://youtu.be/z_AU-Dssteg?si=0W-s1Vil3uGfOGYu) to see how our prototype works.**
 
 # Figma Prototype & Handmade Smartphone Projector
 
