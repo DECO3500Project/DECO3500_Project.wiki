@@ -29,3 +29,25 @@ For our final exhibition stage, we developed and tested a wearable interactive p
 * Some users indicated that while the wearable interactions were beneficial, they occasionally felt distracted by notifications.
 
 
+
+# Exhibition
+![Concept interation](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/3-Tradeshow/Concept%20interation.jpg)
+
+## Prototype
+![Wrist devices](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/3-Tradeshow/Two%20wrist%20devices.jpg)
+
+![Projector](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/3-Tradeshow/Handmade%20Mobilephone%20Projector.jpg)
+
+![NFC](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/3-Tradeshow/NFC.png)
+
+## Sensors we used
+![Vibration motor](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/3-Tradeshow/Vibration%20motor.jpg)
+![Vibration motor](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/3-Tradeshow/Vibration%20Sensors.jpg)
+![Distance sensor and accelerometer](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/3-Tradeshow/Distance%20sensor%20and%20accelerometer.jpg)
+![Sound sensor](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/3-Tradeshow/Sound%20sensor.jpg)
+
+## Design implication & social & mobile
+![Design implication & social & mobile](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/3-Tradeshow/Design%20implication%20%26%20social%20%26%20mobile%20.jpg)
+
+## Prototype demonstration process
+![Final evaluation UX demonstration](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/3-Tradeshow/Final%20evaluation%20UX%20demonstration.jpg)
