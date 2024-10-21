@@ -19,5 +19,31 @@ By the 2nd Stand Up, we had done the paper prototype testings and refined the de
 * Develop the prototype According to the plan and the scenarios.
 
 
+# User testing
+## Testing goals 
+![Paper prototype testing goals](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/2-Functional%20Prototype%20StandUp/Paper%20prototype%20testing%20goals.jpg)
+
+## Testing plans
+![Testing plan](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/2-Functional%20Prototype%20StandUp/Paper%20prototype%20testing%20plan.jpg)
+
+## Testing Findings
+
+### Paper prototype
+![paper prototype](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/2-Functional%20Prototype%20StandUp/Paper%20prototype%201.jpg)
+![paper prototype](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/2-Functional%20Prototype%20StandUp/Paper%20prototype%202.jpg)
+![paper prototype](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/2-Functional%20Prototype%20StandUp/Paper%20prototype%203.jpg)
+![paper protoype](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/2-Functional%20Prototype%20StandUp/Paper%20prototype%204.jpg)
 
 
+### User testing evidence
+![User testing evidence](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/2-Functional%20Prototype%20StandUp/User%20Testing%20Evidence.jpg)
+
+### Testing Findings
+![Testing Findings](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/2-Functional%20Prototype%20StandUp/Finding%20and%20imporvement%20based%20on%20user%20test%20.jpg)
+
+## Further research to improve
+![Further research](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/2-Functional%20Prototype%20StandUp/Deaktop%20Research.jpg)
+
+
+# Description of final UX
+![Description of final UX](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/2-Functional%20Prototype%20StandUp/Description%20of%20fianl%20UX.jpg)
