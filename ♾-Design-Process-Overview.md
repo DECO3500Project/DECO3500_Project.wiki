@@ -20,7 +20,24 @@ Through the paper research, we found that utilizing a Natural User Interface and
 
 
 Based on these insights, we developed an initial concept where users can watch cooking or food videos, like 'tips' from family or friends back home, on shared screens. They then collaborate to create new dishes, using gamified tasks to exchange tips or stories while cooking. 
+## By StandUp1 - Further User Research & Develop our Concept: 
+We then conduct further user research to understand the “site”, “people”, and “resources”, including 1 survey, 2 observations, and 5 interviews:
 
+The survey aimed to provide an overview of target users’ mutual learning experiences during collaborative cooking, covering their demographics, daily cooking habits, collaborative learning experiences, and expectations (link). We received 38 responses and analyzed the results (link), highlighting the following key points:
+
+   * Users mainly adopt and prefer interaction forms like talking and body movement
+   * The most preferred values among users were: Relaxation, Efficiency & Helpfulness, Fun & Creativity, and Increased Interaction/Communication. The least preferred value was Competition.
+
+The observation included both the overall physical environment and common scenarios (link), as well as observations of a complete process (link). The interviews focused on users' specific experiences in mutual learning for cooking, their needs and problems, and progress and priorities (link), with affinity diagrams (link) to gain insights. Based on these findings, we developed a user journey for collaborative cooking (link), representing the following design opportunities:
+  * Uninitiated Teachers vs. Proactive Students – Teaching usually occurs only when asked or when mistakes are noticed.
+  * Unclear Teaching Instructions, Lack of Detail & Explanation – This happens due to the focus on cooking activities.
+  * Lack of Topics and Consistent Conversation – (Knowledge, stories, or cooking techniques) – especially between individuals who are not very familiar with each other.
+  * Inefficient Preference Communication – Food preferences and differences matter, but they are sometimes difficult to communicate and integrate into the cooking process, leading to separate cooking.
+
+Additionally, we researched existing designs for “inspiration”, focusing on collaboration or learning in cooking, as well as international students and shared living (https://miro.com/app/board/uXjVKo_QMWU=/?moveToWidget=3458764598994880718&cot=14
+). We found that gamification and movement detection are commonly used, encouraging exploration, collaboration, and real-time feedback in the cooking process. 
+Based on this research, we designed the first version of the official concept (link), which provides a relaxed, fun experience that encourages mutual learning in collaborative cooking:
+This design visualises collaborative cooking as a progress bar where users earn points and unlock rewards through active participation. Before cooking, users set milestones and preferences for food and chat topics. Points are awarded for completing milestones, and the system tracks progress to encourage teaching and interaction. Users can trigger prompts for help when facing obstacles. Additional points are earned through 4 designed learning methods. Rewards include visual decorations to enhance the dining atmosphere, and the system records the process and generates a collaboration map of user interactions. This storyboard illustrates a typical user scenario:
 ## By StandUp 2 - Paper Prototype Testing, Concept Refine, & Figma Prototype Design 
 
 ### Paper Prototype Testing
@@ -53,9 +70,12 @@ After the demonstration, observations and questions were posed to evaluate UX an
    * What do they like or dislike about the design? 
    * How did the product influence their social interactions and whether it facilitates better communication and collaboration? 
    * Whether the interactions embedded in cooking tasks hinder their workflow or improve efficiency? 
+### User Test Result 
+https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/3-Tradeshow/final%20user%20test%20result%20.png
 
 
 # 5. List of Duties
+Tong Pan responsible for the develop of wearable devices, 
 
 
  
