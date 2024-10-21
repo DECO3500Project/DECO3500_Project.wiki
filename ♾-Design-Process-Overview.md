@@ -21,6 +21,38 @@ Through the paper research, we found that utilizing a Natural User Interface and
 
 Based on these insights, we developed an initial concept where users can watch cooking or food videos, like 'tips' from family or friends back home, on shared screens. They then collaborate to create new dishes, using gamified tasks to exchange tips or stories while cooking. 
 
+## By StandUp 2 - Paper Prototype Testing, Concept Refine, & Figma Prototype Design 
+
+### Paper Prototype Testing
+We conducted further research (link) to refine interaction design mechanisms and tested a paper prototype to evaluate feasibility and user interaction. Our focus was on input methods for task completion, inputs when encountering obstacles, how to propose chat topics, and assessing the effectiveness of the mutual learning mechanism. The Think-Aloud method allowed users to complete tasks based on our concept (link). 
+### User feedback includes: 
+The shared screen's usage was limited. 
+Rarely used hand movement to trigger obstacles, instead asking for help directly.  Consequently, the 4 learning methods which were designed to appear when an obstacle was triggered, are not that effective. 
+Food preferences were not used in the following cooking.
+### Concept Refine
+* **Pre-setting:** Replace the digital shared screen with a portable projector mounted above the cooktop. Based on previous observations, the cooktop is the most frequently used area for cooking and gathering. Voice input will enable users to set cooking milestones, select food preferences, and choose chat topics through the projection.
+* **Cooking Progress**: 
+  * **Learning Methods**: The hand gesture has been changed to users touching each other's wearable devices. Since users tend to stay close to one another when asking questions, the wrist devices a more accessible for interactions for triggering obstacle notifications. Haptic feedback is provided to ensure notifications are received even when users are not in front of the projection. When encountering a problem, users touch each other’s wrist devices, triggering haptic feedbacks, with a pop-up displaying the four methods. Users can choose one method, and upon completion, the system awards points.
+  * **The four learning methods** are:
+    * **You Try It**: After the teacher’s demonstration, learners practise by swapping roles with the teacher, detected by wearable device sensors.
+    * **Go Get It**: Learners retrieve appropriate tools, with NFC tags confirming correct selections via haptic and visual feedback.
+    * **Tell Me Why**: Users share cooking tips and their reasoning, confirmed through voice recognition and wearable devices.
+    * **Learn from Stories**: Users narrate the story behind a dish, with task completion confirmed via voice recognition and wearable devices.
+  * **Pop-up Chat Topics**: Added haptic feedback and visual notifications to improve their visibility. Prolonged silence will trigger reminders to suggest chatting about pre-set topics.
+  * ****Food Preference Notifications****: Users receive reminders of their food preferences during cooking by getting their wrist device close to an item (e.g., chili powder), they get haptic and visual feedback reminders about their preferences (e.g., “People like spicy!”).
+3. Reward: After cooking, projection provides visual decorations on the dining table and wall. Users receive a video of the cooking process as a recall. They can view a collaboration network map on the projection screen via a cloud link.
+We also created a Figma prototype (link) for the digital prototype.
+
+## By Exhibition - Develop, Final Functional Prototype Testing
+### Develop 
+Based on the Figma prototype, we tested and analysed functional and mimic parts, and the development methods, including NFC & mobilephone, Arduino, and Figma. We then developed the prototype and projector accordingly. (link to 3. Prototype)
+Task Flow and Key Features Experienced
+In the demonstration, we set a scenario where two users took on the teacher and learner roles. The system captured their voice input and displayed it as text while they set milestones, and food preferences and chat topics were selected through the Figma prototype. Their wearable devices came close together when encountering problems, triggering a vibration notification. They successfully detected NFC tags on kitchen tools with their wearable devices for the 'Go Get It' method. The wearable devices monitored users' positional changes through sensors during the 'You Try It' method. Users experienced the other two learning methods, 'Tell Me Why' and 'Learn from Stories,' and completed all milestones. Rewards were shown through a handmade projector.
+### User Experience Evaluation
+After the demonstration, observations and questions were posed to evaluate UX and social effects:
+   * What do they like or dislike about the design? 
+   * How did the product influence their social interactions and whether it facilitates better communication and collaboration? 
+   * Whether the interactions embedded in cooking tasks hinder their workflow or improve efficiency? 
 
 
 # 5. List of Duties
