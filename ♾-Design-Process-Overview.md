@@ -41,7 +41,7 @@ This design visualises collaborative cooking as a progress bar where users earn 
 ## By StandUp 2 - Paper Prototype Testing, Concept Refine, & Figma Prototype Design 
 
 ### Paper Prototype Testing
-We conducted further research (link) to refine interaction design mechanisms and tested a paper prototype to evaluate feasibility and user interaction. Our focus was on input methods for task completion, inputs when encountering obstacles, how to propose chat topics, and assessing the effectiveness of the mutual learning mechanism. The Think-Aloud method allowed users to complete tasks based on our concept (link). 
+We conducted further research https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/2-Functional%20Prototype%20StandUp/Deaktop%20Research.jpg to refine interaction design mechanisms and tested a paper prototype to evaluate feasibility and user interaction. Our focus was on input methods for task completion, inputs when encountering obstacles, how to propose chat topics, and assessing the effectiveness of the mutual learning mechanism. The Think-Aloud method allowed users to complete tasks based on our concept [(link)](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/2-Functional%20Prototype%20StandUp/Paper%20prototype%20testing%20plan.jpg). 
 ### User feedback includes: 
 The shared screen's usage was limited. 
 Rarely used hand movement to trigger obstacles, instead asking for help directly.  Consequently, the 4 learning methods which were designed to appear when an obstacle was triggered, are not that effective. 
@@ -58,11 +58,11 @@ Food preferences were not used in the following cooking.
   * **Pop-up Chat Topics**: Added haptic feedback and visual notifications to improve their visibility. Prolonged silence will trigger reminders to suggest chatting about pre-set topics.
   * ****Food Preference Notifications****: Users receive reminders of their food preferences during cooking by getting their wrist device close to an item (e.g., chili powder), they get haptic and visual feedback reminders about their preferences (e.g., “People like spicy!”).
 3. Reward: After cooking, projection provides visual decorations on the dining table and wall. Users receive a video of the cooking process as a recall. They can view a collaboration network map on the projection screen via a cloud link.
-We also created a Figma prototype (link) for the digital prototype.
+We also created a Figma prototype (https://www.figma.com/proto/X5FIVdsP2S1bFrMx241lQ5/DECO3500-Progress-UI---Final-ver?page-id=2001%3A33042&node-id=2001-33126&node-type=canvas&viewport=350%2C179%2C0.1&t=2iDlnNfuYctNtXDj-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=2001%3A33126) for the digital prototype.
 
 ## By Exhibition - Develop, Final Functional Prototype Testing
 ### Develop 
-Based on the Figma prototype, we tested and analysed functional and mimic parts, and the development methods, including NFC & mobilephone, Arduino, and Figma. We then developed the prototype and projector accordingly. (link to 3. Prototype)
+Based on the Figma prototype, we tested and analysed functional and mimic parts, and the development methods, including NFC & mobilephone, Arduino, and Figma. We then developed the prototype and projector accordingly. (https://www.figma.com/proto/X5FIVdsP2S1bFrMx241lQ5/DECO3500-Progress-UI---Final-ver?page-id=2001%3A33042&node-id=2001-33126&node-type=canvas&viewport=350%2C179%2C0.1&t=2iDlnNfuYctNtXDj-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=2001%3A33126)
 Task Flow and Key Features Experienced
 In the demonstration, we set a scenario where two users took on the teacher and learner roles. The system captured their voice input and displayed it as text while they set milestones, and food preferences and chat topics were selected through the Figma prototype. Their wearable devices came close together when encountering problems, triggering a vibration notification. They successfully detected NFC tags on kitchen tools with their wearable devices for the 'Go Get It' method. The wearable devices monitored users' positional changes through sensors during the 'You Try It' method. Users experienced the other two learning methods, 'Tell Me Why' and 'Learn from Stories,' and completed all milestones. Rewards were shown through a handmade projector.
 ### User Experience Evaluation
@@ -75,7 +75,7 @@ https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/3-Tradeshow/
 
 
 # 5. List of Duties
-Tong Pan responsible for the develop of wearable devices, 
+Ji Long was responsible for the NFC, voice recognition, and progress bar; Yanzhuo was responsible for the Figma prototype; and Tong Pan was responsible for the development of wearable devices.
 
 
  
