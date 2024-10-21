@@ -25,7 +25,7 @@ Initially, we defined the target users as international students who lived in sh
 
 To overcome these, mutual learning is highly effective. It promotes collaboration, enhances socialisation, and boosts beginners' confidence and engagement.
 
-Through the paper research, we found that utilizing a Natural User Interface and multimodal input, such as gestures, body movements, voice input, and visual output, can enhance user interactions in cooking. Furthermore, we identified several existing attempts that addressed similar issues but had certain limitations.
+Through the paper research, we found that utilizing a Natural User Interface and multimodal input, such as gestures, body movements, voice input, and visual output, can enhance user interactions in cooking. Furthermore, we identified several existing attempts that addressed similar issues but had certain limitations [1-4].
 
 ![Existing Attempts](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/0-Design%20Proposal/Existing%20attempts.png)
 
