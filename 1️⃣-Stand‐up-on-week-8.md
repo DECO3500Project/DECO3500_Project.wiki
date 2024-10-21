@@ -3,11 +3,11 @@
 During the 1st standup, we conducted surveys, user interviews, and observations to gain a deeper understanding of user needs. Using affinity diagrams and user journeys, we refined our design concept and introduced it through an initial paper prototype.
 
 ## Key Outcomes
-* Insights from user research
- * Users preferred to interact through verbal and physical interaction in collaborative cooking, valuing relaxation, efficiency, fun and communication.
+* ### Insights from user research
+  * Users preferred to interact through verbal and physical interaction in collaborative cooking, valuing relaxation, efficiency, fun and communication.
 
-* Identify design opportunities
- * Passive teaching, unclear instructions, lack of topics and miscommunication of preferences are the key findings
+* ### Identify design opportunities
+  * Passive teaching, unclear instructions, lack of topics and miscommunication of preferences are the key findings
 
 
 ## Feedbacks
