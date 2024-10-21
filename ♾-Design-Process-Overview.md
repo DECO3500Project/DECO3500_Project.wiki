@@ -100,12 +100,7 @@ Ji Long was responsible for the NFC, voice recognition, and progress bar; Yanzhu
 * Isaku, T., & Iba, T. (2015). Creative CoCooking patterns: A pattern language for creative collaborative cooking. In EuroPLoP '15: * Proceedings of the 20th European Conference on Pattern Languages of Programs (pp. 1–17). https://doi.org/10.1145/2855321.2855366
 * Morag Yaar, N., Sadka, O., Shatil, I., Aharonson, M., Efrima, B., Barda, T., Hayat, M., Zuckerman, O., & Erel, H. (2024). Kitchef: A TUI for ParentChild Cooking Together. Extended Abstracts of the 2024 CHI Conference on Human Factors in Computing Systems, 1–7.
 https://doi.org/10.1145/3613905.3650970
-* Yuru Huang, Liyi Xu, You Zhou, Qiongyan Chen, Zhiqing Wu, Li Feng,
-and Mingming Fan. 2024. Toward Leveraging Augmented Reality (AR) for
-Enhancing Remote Intergenerational Communication in Cooking Scenarios. In
-Proceedings of the Eleventh International Symposium of Chinese CHI (CHCHI '23).
-Association for Computing Machinery, New York, NY, USA, 491–496.
-https://doi.org/10.1145/3629606.3629658
+* Schuhmacher, L., Pagenkopf, A., Ragavendra Lingamaneni, & Scheible, J. (2018). Emotion Enhancement through Ubiquitous Media Technology in a Smart Kitchen Environment. https://doi.org/10.1145/3282894.3282904
 
 
 
