@@ -5,7 +5,7 @@
 
 # 2. Prototype
   * [Wearable device](https://github.com/DECO3500Project/DECO3500_Project/wiki/Prototype-%E2%80%90-Shall-We-Cook) develop using two Arduino boards with multiple type of sensors.
-  * [NFC] and [HTML] are used to realise "Go get it", combine Kitchen tools with food preference, and the 
+  * [NFC](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/3-Tradeshow/Shortcuts.jpg) and [HTML](https://github.com/DECO3500Project/DECO3500_Project/tree/main/Prototype/HTMLs/ShallWeCook) are used to realise "Go get it", combine Kitchen tools with food preference, and the 
   * The [Figma prototype](https://www.figma.com/proto/X5FIVdsP2S1bFrMx241lQ5/DECO3500-Progress-UI---Final-ver?page-id=0%3A1&node-id=2346-28127&node-type=canvas&viewport=275%2C179%2C0.06&t=uFzhnjl240XGxJ4u-1&scaling=contain&content-scaling=fixed&starting-point-node-id=2346%3A28127) was used for most of the other screens on both shared screen projections and [Wrist devices](https://www.figma.com/proto/X5FIVdsP2S1bFrMx241lQ5/DECO3500-Progress-UI---Final-ver?page-id=2001%3A33042&node-id=2001-33126&node-type=canvas&viewport=350%2C179%2C0.1&t=2iDlnNfuYctNtXDj-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=2001%3A33126)
 
 
