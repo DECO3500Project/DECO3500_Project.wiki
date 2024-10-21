@@ -1,3 +1,4 @@
+# 🔍 Ethical Considerations
 Based on the Ethics for Interaction Design framework[[1]](https://www.zotero.org/google-docs/?Msft93) and the Ethical Disclaimer tool [[2]](https://www.zotero.org/google-docs/?d6yV34), we analyse the ethical risks and implications as the following:
 
 # 1. Inconsistent with Personal Values when Encouraging Social
