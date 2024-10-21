@@ -47,6 +47,8 @@ To overcome cultural barriers, foster connections, and provide a sense of belong
 * Skills and Experiences: Culinary proficiency; Communication; Collaboration; Adaptability; Health & Nutrition Awareness; Budget management
 * Priorities: Learning cooking skills or food culture; Social and Communication; Collaboration
 
+![User Flow](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/1-User%20Research%20Standup/User%20flow.png)
+
 
 ## Design Opportunities
 
@@ -55,14 +57,12 @@ Our goal is to help international students communicate without stress or anxiety
 We aim to provide an immersive environment where students can enhance their cooking skills while sharing cultural experiences and habits. Users collaborate through a shared screen and wearable devices, with the system detecting hand movements and other inputs, such as voice input, kitchen tool tags, and exchanging physical locations. Then the system provides visual feedback on the shared screen, while offering both visual and haptic feedback through the wrist-worn devices.
 
 
-## Inspiration/Mood Boards
+## Inspirations
 
-
+![Inspirations](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/1-User%20Research%20Standup/Inspirations.jpg)
 
 
 # User Research
-
-
 
 ## Survey and Findings
 
@@ -71,7 +71,12 @@ We aim to provide an immersive environment where students can enhance their cook
 ## Observation
 We did two observations in different environments, Uq res and a house kitchen.
 
-![Observation Findings](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/1-User%20Research%20Standup/Observation%20findings.jpg)
+### Observation 1 - kitchen at Uq res
+![Observation Findings 1](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/1-User%20Research%20Standup/Observation%201%20-%20over%20environment%20%26%20common%20features.jpg)
+
+### Observation 2 - a house kitchen
+![Observation Findings 2](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/1-User%20Research%20Standup/Observation%202%20-%20whole%20flow.jpg)
+
 
 ## Interviews
 
@@ -79,8 +84,8 @@ We did two observations in different environments, Uq res and a house kitchen.
 
 ![Interview_Affinity Diagram & Raw Insights](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/1-User%20Research%20Standup/Affinity%20Diagram.jpg)
 
-
-## 
+## Concept descriptions
+![Concept description](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/1-User%20Research%20Standup/Design%20description.jpg)
 
 
 ## Storyboards
