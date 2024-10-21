@@ -1,3 +1,24 @@
+# Summary
+## State of Project
+During the 1st standup, we conducted surveys, user interviews, and observations to gain a deeper understanding of user needs. Using affinity diagrams and user journeys, we refined our design concept and introduced it through an initial paper prototype.
+
+## Key Outcomes
+* Insights from user research
+ * Users preferred to interact through verbal and physical interaction in collaborative cooking, valuing relaxation, efficiency, fun and communication.
+
+* Identify design opportunities
+ * Passive teaching, unclear instructions, lack of topics and miscommunication of preferences are the key findings
+
+
+## Feedbacks
+* Consider how to conduct user testing. For example, how will you simply explain the concept to help users understand it? How will you instruct them? What do you aim to discover from the user testing?
+
+
+## Action Items
+* Start user testing
+* Review the design concept and research how to achieve the functionality of the prototype, and determine which aspects need to be simulated.
+
+
 # Project descriptions
 
 ## Domain & Problem Space
@@ -45,8 +66,6 @@ We aim to provide an immersive environment where students can enhance their cook
 
 ## Survey and Findings
 
-
-
 ![Survey Finding](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/1-User%20Research%20Standup/Survey%20Data%20Insights.jpg)
 
 ## Observation
@@ -66,5 +85,4 @@ We did two observations in different environments, Uq res and a house kitchen.
 
 ## Storyboards
 
-![](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/Storyboard.png)
-
+![Storyboard](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/1-User%20Research%20Standup/Storyboard.png)
