@@ -17,3 +17,34 @@ By the 2nd Stand Up, we had done the paper prototype testings and refined the de
 ## Action Items
 * Develop the scene and interactions for the Tradeshow.
 * Develop the prototype According to the plan and the scenarios.
+
+
+
+# User Research
+
+
+
+## Survey and Findings
+
+
+
+![Survey Finding](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/1-User%20Research%20Standup/Survey%20Data%20Insights.jpg)
+
+## Observation
+We did two observations in different environments, Uq res and a house kitchen.
+
+![Observation Findings](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/1-User%20Research%20Standup/Observation%20findings.jpg)
+
+## Interviews
+
+![Interview Question](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/1-User%20Research%20Standup/Interview%20Questions.jpg)
+
+![Interview_Affinity Diagram & Raw Insights](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/1-User%20Research%20Standup/Affinity%20Diagram.jpg)
+
+
+## 
+
+
+## Storyboards
+
+![](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/Storyboard.png)
