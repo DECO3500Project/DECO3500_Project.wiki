@@ -35,10 +35,13 @@ The [Survey](https://docs.google.com/forms/d/1SBKqsKd9rK4L8l7M3JLfoMK-YyV-r8aXwZ
 3. Interaction/Communication. The least preferred value was Competition.
 
 The observation included both [the overall physical environment and common scenarios](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/1-User%20Research%20Standup/Observation%201%20-%20over%20environment%20%26%20common%20features.jpg), as well as observations of [a complete process](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/1-User%20Research%20Standup/Observation%202%20-%20whole%20flow.jpg).
+
 ![Observation Datas](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/1-User%20Research%20Standup/Observation-2in1.png)
 
 The [Interviews](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/1-User%20Research%20Standup/Interview%20Questions.jpg) focused on users' specific experiences in mutual learning for cooking, their needs and problems, and progress and priorities, with [Affinity Diagram](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/1-User%20Research%20Standup/Affinity%20Diagram.jpg) to gain insights. Based on these findings, we developed a user journey for collaborative cooking, representing the following design opportunities:
+
 ![User Journey](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/1-User%20Research%20Standup/User%20Journey.jpg)
+
 * **Uninitiated Teachers vs. Proactive Students** – Teaching usually occurs only when asked or when mistakes are noticed.
 * **Unclear Teaching Instructions, Lack of Detail & Explanation**– This happens due to the focus on cooking activities.
 * **Lack of Topics and Consistent Conversation** – (Knowledge, stories, or cooking techniques) – especially between individuals who are not very familiar with each other.
