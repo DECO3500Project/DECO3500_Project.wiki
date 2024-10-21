@@ -54,6 +54,10 @@ The [Interviews](https://github.com/DECO3500Project/DECO3500_Project/blob/main/i
 * **Lack of Topics and Consistent Conversation** – (Knowledge, stories, or cooking techniques) – especially between individuals who are not very familiar with each other.
 * **Inefficient Preference Communication** – Food preferences and differences matter, but they are sometimes difficult to communicate and integrate into the cooking process, leading to separate cooking.
 
+Additionally, we researched [existing designs for “inspiration”](https://miro.com/app/board/uXjVKo_QMWU=/?moveToWidget=3458764598994880718&cot=14), focusing on collaboration or learning in cooking, as well as international students and shared living. We found that gamification and movement detection are commonly used, encouraging exploration, collaboration, and real-time feedback in the cooking process. 
+Based on this research, we designed the first version of [the official concept](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/1-User%20Research%20Standup/Design%20description.jpg), which provides a relaxed, fun experience that encourages mutual learning in collaborative cooking:
+This design visualises collaborative cooking as a progress bar where users earn points and unlock rewards through active participation. Before cooking, users set milestones and preferences for food and chat topics. Points are awarded for completing milestones, and the system tracks progress to encourage teaching and interaction. Users can trigger prompts for help when facing obstacles. Additional points are earned through 4 designed learning methods. Rewards include visual decorations to enhance the dining atmosphere, and the system records the process and generates a collaboration map of user interactions. This storyboard illustrates a typical user scenario:
+![Initial Storyboard](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/1-User%20Research%20Standup/Storyboard.png)
 
 
 ## By StandUp 2 - Paper Prototype Testing, Concept Refine, & Figma Prototype Design 
