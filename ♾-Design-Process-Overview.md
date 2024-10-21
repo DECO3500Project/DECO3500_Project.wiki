@@ -115,8 +115,8 @@ After the demonstration, observations and questions were posed to evaluate UX an
 
 [1]L. Macdonald, “Designing for Location Dependence,” Designforlocation.org, 2024. https://designforlocation.org/
 
-[2]Taichi Isaku and T. Iba, “Creative CoCooking patterns,” Jul. 2015, doi: https://doi.org/10.1145/2855321.2855366.
-
+[2]J. Paay, J. Kjeldskov, and M. Skov, “Connecting in the Kitchen: An Empirical Study of Physical Interactions while Cooking Together at Home,” doi: https://doi.org/10.1145/2675133.2675194.
+‌
 [3]Taichi Isaku and T. Iba, “Creative CoCooking patterns,” Jul. 2015, doi: https://doi.org/10.1145/2855321.2855366.
 
 [4]Noa Morag Yaar et al., “Kitchef: A TUI for Parent-Child Cooking Together,” May 2024, doi: https://doi.org/10.1145/3613905.3650970.
