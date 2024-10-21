@@ -1,5 +1,5 @@
 
-#Figma Prototype & Handmade Smartphone Projector
+# Figma Prototype & Handmade Smartphone Projector
 
 The Figma prototype was used for most of the other screens on both [shared screen projections](https://www.figma.com/proto/X5FIVdsP2S1bFrMx241lQ5/DECO3500-Progress-UI---Final-ver?page-id=0%3A1&node-id=2346-28127&node-type=canvas&viewport=275%2C179%2C0.06&t=uFzhnjl240XGxJ4u-1&scaling=contain&content-scaling=fixed&starting-point-node-id=2346%3A28127) and [wrist devices](https://www.figma.com/proto/X5FIVdsP2S1bFrMx241lQ5/DECO3500-Progress-UI---Final-ver?page-id=2001%3A33042&node-id=2001-33126&node-type=canvas&viewport=350%2C179%2C0.1&t=2iDlnNfuYctNtXDj-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=2001%3A33126)(present using mobile phones). Ideally, these flows are automatic along with time and detections in our design. However, for flexible process control during the exhibition, currently, most interactions between screens are clicking. A demonstrator will operate these clicks for users to help them experience the “automatic” flow.
 
@@ -15,7 +15,7 @@ The voice input system allows users to discuss milestones verbally. By visiting 
 The progress bar system visually represents how milestones show on projection. After completing the pre-setup, characters will move toward the next milestone with time passing, indicating user progress. When reaching a milestone, a pop-up prompt requires user confirmation to continue. This process repeats until all milestones are completed. The progress bar is built using HTML and CSS, while JavaScript manages the animation and milestone transitions.
 
 
-#Arduino - Main function 
+# Arduino - Main function 
 We use two Arduino boards as the main controllers, each equipped with an ultrasonic sensor, vibration motor, MPU6050 accelerometer, and sound sensor, functioning as wearable devices attached to users' wrists. The system has several key functions:
 Haptic Notification for Problem-Solving: Users touch each other’s wrist devices to trigger haptic notifications, reminding them to select a learning method when encountering a problem. The ultrasonic sensors detect the distance between users' wrists, activating the vibration motor if the detected distance is less than 5 cm.
 
