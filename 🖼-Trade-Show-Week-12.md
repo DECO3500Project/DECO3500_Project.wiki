@@ -7,7 +7,7 @@ For our final exhibition stage, we developed and tested a wearable interactive p
 
 * ### Prototype Development:
 
-  * Successfully developed wearable devices, progress bar, voice recognition, integrated with NFC technology， projector and Figma Prototype to demonstrate its practical application in a collaborative cooking context.
+  * Successfully developed wearable devices, progress bar, voice recognition, integrated with NFC technology， projector and Figma prototype to demonstrate its practical application in a collaborative cooking context.
 * ### Demonstration of Task Flow:
 
   * Users were guided through a task flow to experience the key features of the prototype.
