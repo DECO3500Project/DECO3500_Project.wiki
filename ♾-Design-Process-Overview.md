@@ -22,9 +22,11 @@ To overcome these, mutual learning is highly effective. It promotes collaboratio
 
 Through the paper research, we found that utilizing a Natural User Interface and multimodal input, such as gestures, body movements, voice input, and visual output, can enhance user interactions in cooking. Furthermore, we identified several existing attempts that addressed similar issues but had certain limitations.
 
+![Existing Attempts](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/0-Design%20Proposal/Existing%20attempts.png)
 
 Based on these insights, we developed an initial concept where users can watch cooking or food videos, like 'tips' from family or friends back home, on shared screens. They then collaborate to create new dishes, using gamified tasks to exchange tips or stories while cooking. 
 
+![The inital concept](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/0-Design%20Proposal/The%20initial%20concept.png)
 
 ## 4.2 StandUp1 (Further User Research & Develop our Concept) - W7~8
 
