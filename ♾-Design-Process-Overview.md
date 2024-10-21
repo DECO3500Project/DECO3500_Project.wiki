@@ -7,7 +7,7 @@ Our design focuses on mutual learning through collaborative cooking among intern
 
 # 4. Process
 
-## Design Proposal (Initial User Research & The initial 2 concept)
+## 4.1 Design Proposal (Initial User Research & The initial 2 concept) - W1~6
 Initially, we defined the target users as international students who lived in shared accommodations. By conducting over 20 papers (https://docs.google.com/document/d/1nVxPp8HwMlmayA6rUpZWVH7A4CMphOY4I2J5DmHfFhI/edit?usp=sharing and ) and 4 user interviews **(images and transcript)**, we understand that the kitchen located in an international student-shared accommodation, apartment, and house has limited space and a fixed layout. And also, we identified several common challenges: 
 * Cultural and language barriers
 * Cooking as a Burden for Novice Cooks
@@ -20,24 +20,28 @@ Through the paper research, we found that utilizing a Natural User Interface and
 
 
 Based on these insights, we developed an initial concept where users can watch cooking or food videos, like 'tips' from family or friends back home, on shared screens. They then collaborate to create new dishes, using gamified tasks to exchange tips or stories while cooking. 
-## By StandUp1 - Further User Research & Develop our Concept: 
+
+
+## 4.2 StandUp1 (Further User Research & Develop our Concept) - W7~8
+
 We then conduct further user research to understand the “site”, “people”, and “resources”, including 1 survey, 2 observations, and 5 interviews:
+The [Survey](https://docs.google.com/forms/d/1SBKqsKd9rK4L8l7M3JLfoMK-YyV-r8aXwZurWsmLn_k/edit?ts=66d8196f) aimed to provide an overview of target users’ mutual learning experiences during collaborative cooking, covering their demographics, daily cooking habits, collaborative learning experiences, and expectations. We received 38 responses and analyzed the [Insight](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/1-User%20Research%20Standup/Survey%20Data%20Insights.jpg), highlighting the following key points:
+1. Users mainly adopt and prefer interaction forms like talking and body movement
+2. The most preferred values among users were: Relaxation, Efficiency & Helpfulness, Fun & Creativity, and Increased 
+3. Interaction/Communication. The least preferred value was Competition.
 
-The survey aimed to provide an overview of target users’ mutual learning experiences during collaborative cooking, covering their demographics, daily cooking habits, collaborative learning experiences, and expectations (link). We received 38 responses and analyzed the results (link), highlighting the following key points:
+The observation included both [the overall physical environment and common scenarios](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/1-User%20Research%20Standup/Observation%201%20-%20over%20environment%20%26%20common%20features.jpg), as well as observations of [a complete process](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/1-User%20Research%20Standup/Observation%202%20-%20whole%20flow.jpg).
+![Observation Datas](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/1-User%20Research%20Standup/Observation-2in1.png)
 
-   * Users mainly adopt and prefer interaction forms like talking and body movement
-   * The most preferred values among users were: Relaxation, Efficiency & Helpfulness, Fun & Creativity, and Increased Interaction/Communication. The least preferred value was Competition.
+The [Interviews](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/1-User%20Research%20Standup/Interview%20Questions.jpg) focused on users' specific experiences in mutual learning for cooking, their needs and problems, and progress and priorities, with [Affinity Diagram](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/1-User%20Research%20Standup/Affinity%20Diagram.jpg) to gain insights. Based on these findings, we developed a user journey for collaborative cooking, representing the following design opportunities:
+![User Journey](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/1-User%20Research%20Standup/User%20Journey.jpg)
+* **Uninitiated Teachers vs. Proactive Students** – Teaching usually occurs only when asked or when mistakes are noticed.
+* **Unclear Teaching Instructions, Lack of Detail & Explanation**– This happens due to the focus on cooking activities.
+* **Lack of Topics and Consistent Conversation** – (Knowledge, stories, or cooking techniques) – especially between individuals who are not very familiar with each other.
+* **Inefficient Preference Communication** – Food preferences and differences matter, but they are sometimes difficult to communicate and integrate into the cooking process, leading to separate cooking.
 
-The observation included both the overall physical environment and common scenarios (link), as well as observations of a complete process (link). The interviews focused on users' specific experiences in mutual learning for cooking, their needs and problems, and progress and priorities (link), with affinity diagrams (link) to gain insights. Based on these findings, we developed a user journey for collaborative cooking (link), representing the following design opportunities:
-  * Uninitiated Teachers vs. Proactive Students – Teaching usually occurs only when asked or when mistakes are noticed.
-  * Unclear Teaching Instructions, Lack of Detail & Explanation – This happens due to the focus on cooking activities.
-  * Lack of Topics and Consistent Conversation – (Knowledge, stories, or cooking techniques) – especially between individuals who are not very familiar with each other.
-  * Inefficient Preference Communication – Food preferences and differences matter, but they are sometimes difficult to communicate and integrate into the cooking process, leading to separate cooking.
 
-Additionally, we researched existing designs for “inspiration”, focusing on collaboration or learning in cooking, as well as international students and shared living (https://miro.com/app/board/uXjVKo_QMWU=/?moveToWidget=3458764598994880718&cot=14
-). We found that gamification and movement detection are commonly used, encouraging exploration, collaboration, and real-time feedback in the cooking process. 
-Based on this research, we designed the first version of the official concept (link), which provides a relaxed, fun experience that encourages mutual learning in collaborative cooking:
-This design visualises collaborative cooking as a progress bar where users earn points and unlock rewards through active participation. Before cooking, users set milestones and preferences for food and chat topics. Points are awarded for completing milestones, and the system tracks progress to encourage teaching and interaction. Users can trigger prompts for help when facing obstacles. Additional points are earned through 4 designed learning methods. Rewards include visual decorations to enhance the dining atmosphere, and the system records the process and generates a collaboration map of user interactions. This storyboard illustrates a typical user scenario:
+
 ## By StandUp 2 - Paper Prototype Testing, Concept Refine, & Figma Prototype Design 
 
 ### Paper Prototype Testing
