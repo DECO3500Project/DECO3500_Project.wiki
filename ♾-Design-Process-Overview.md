@@ -45,7 +45,7 @@ The [Interviews](https://github.com/DECO3500Project/DECO3500_Project/blob/main/i
 ## By StandUp 2 - Paper Prototype Testing, Concept Refine, & Figma Prototype Design 
 
 ### Paper Prototype Testing
-We conducted [Further research ](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/2-Functional%20Prototype%20StandUp/Deaktop%20Research.jpg) to refine interaction design mechanisms and tested a paper prototype to evaluate feasibility and user interaction. Our focus was on input methods for task completion, inputs when encountering obstacles, how to propose chat topics, and assessing the effectiveness of the mutual learning mechanism. The [Think aloud]((https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/2-Functional%20Prototype%20StandUp/Paper%20prototype%20testing%20plan.jpg)) allowed users to complete tasks based on our concept. 
+We conducted [Further research ](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/2-Functional%20Prototype%20StandUp/Deaktop%20Research.jpg) to refine interaction design mechanisms and tested a paper prototype to evaluate feasibility and user interaction. Our focus was on input methods for task completion, inputs when encountering obstacles, how to propose chat topics, and assessing the effectiveness of the mutual learning mechanism. The [Think aloud](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/2-Functional%20Prototype%20StandUp/Paper%20prototype%20testing%20plan.jpg) allowed users to complete tasks based on our concept. 
 ### User feedback includes: 
 The shared screen's usage was limited. 
 Rarely used hand movement to trigger obstacles, instead asking for help directly.  Consequently, the 4 learning methods which were designed to appear when an obstacle was triggered, are not that effective. 
@@ -74,7 +74,7 @@ After the demonstration, observations and questions were posed to evaluate UX an
    * What do they like or dislike about the design? 
    * How did the product influence their social interactions and whether it facilitates better communication and collaboration? 
    * Whether the interactions embedded in cooking tasks hinder their workflow or improve efficiency? 
-### [User test result](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/3-Tradeshow/final%20user%20test%20result%20.png)
+### [User Test Result](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/3-Tradeshow/final%20user%20test%20result%20.png)
 
 
 
