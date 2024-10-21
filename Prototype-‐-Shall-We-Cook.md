@@ -7,12 +7,13 @@ The Figma prototype was used for screens on both [shared screen projections](htt
 The rewards (decoration & collaboration network map) are also mimicked with Figma, allowing viewing projection effects with a smartphone in the handmade projector. 
 
 
-[HTML for Voice input](https://lightskyblue.github.io/ShallWeCook/voice.html)
+Please refer to [HTML for Voice input](https://lightskyblue.github.io/ShallWeCook/voice.html) to try the voice input function
 
 The voice input system allows users to discuss milestones verbally. By visiting the provided link and clicking the "Start" button, users can enable the microphone and begin speaking. After speaking, users click "Stop" to display the transcribed discussion. Input each milestone separately to ensure more accurate recognition. The system uses HTML and CSS for layout, with JavaScript handling the Chrome Web Speech API for voice input.
 
 
-[HTML for Progress bar](https://lightskyblue.github.io/ShallWeCook/progress_bar.html)
+Please refer to [HTML for Progress bar](https://lightskyblue.github.io/ShallWeCook/progress_bar.html) to check the progress bar function
+
 The progress bar system visually represents how milestones show on projection. After completing the pre-setup, characters will move toward the next milestone with time passing, indicating user progress. When reaching a milestone, a pop-up prompt requires user confirmation to continue. This process repeats until all milestones are completed. The progress bar is built using HTML and CSS, while JavaScript manages the animation and milestone transitions.
 
 
