@@ -91,7 +91,19 @@ After the demonstration, observations and questions were posed to evaluate UX an
 
 
 # 5. List of Duties
-Ji Long was responsible for the NFC, voice recognition, and progress bar; Yanzhuo was responsible for the Figma prototype; and Tong Pan was responsible for the development of wearable devices.
+**Yanzhuo Yang**
+* Figma Prototype, Visual design
+* Desktop Research and UX design
+
+**Tong Pan**
+* Development of wrist devices (Arduino part)
+* Desktop Research and UX design
+
+**Ji Long**
+* HTML development and NFC tag detection
+* Video shooting and editing
+* Desktop Research and UX design
+
 
 # 6. Reference
 
