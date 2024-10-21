@@ -51,3 +51,7 @@ For our final exhibition stage, we developed and tested a wearable interactive p
 
 ## Prototype demonstration process
 ![Final evaluation UX demonstration](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/3-Tradeshow/Final%20evaluation%20UX%20demonstration.jpg)
+## Script for demonstration
+![](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/3-Tradeshow/Evaluation%20script%201.png)
+![](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/3-Tradeshow/Evaluation%20script%202.png)
+![](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/3-Tradeshow/Evaluation%20script%203.png)
