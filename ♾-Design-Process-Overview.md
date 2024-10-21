@@ -1,6 +1,8 @@
 # 1. Conference poster & Promotional Material
 **Poster** ![Poster](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/3-Tradeshow/Tradeshow%20Poster.png)
-**Video** https://youtu.be/z_AU-Dssteg?si=0W-s1Vil3uGfOGYu
+
+[Video](https://youtu.be/z_AU-Dssteg?si=0W-s1Vil3uGfOGYu)
+
 # 2. Prototype
   * The [Figma prototype](https://www.figma.com/proto/X5FIVdsP2S1bFrMx241lQ5/DECO3500-Progress-UI---Final-ver?page-id=0%3A1&node-id=2346-28127&node-type=canvas&viewport=275%2C179%2C0.06&t=uFzhnjl240XGxJ4u-1&scaling=contain&content-scaling=fixed&starting-point-node-id=2346%3A28127) was used for most of the other screens on both shared screen projections and [Wrist devices](https://www.figma.com/proto/X5FIVdsP2S1bFrMx241lQ5/DECO3500-Progress-UI---Final-ver?page-id=2001%3A33042&node-id=2001-33126&node-type=canvas&viewport=350%2C179%2C0.1&t=2iDlnNfuYctNtXDj-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=2001%3A33126)
   * [Wearable device](https://github.com/DECO3500Project/DECO3500_Project/wiki/Prototype-%E2%80%90-Shall-We-Cook) develop using two Arduino boards with multiple type of sensors.
