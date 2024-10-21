@@ -1,3 +1,5 @@
+♾ Design Process Overview
+
 # 1. Conference poster & Promotional Material
 **Poster** ![Poster](https://github.com/DECO3500Project/DECO3500_Project/blob/main/image/3-Tradeshow/Tradeshow%20Poster.png)
 
