@@ -90,5 +90,25 @@ After the demonstration, observations and questions were posed to evaluate UX an
 # 5. List of Duties
 Ji Long was responsible for the NFC, voice recognition, and progress bar; Yanzhuo was responsible for the Figma prototype; and Tong Pan was responsible for the development of wearable devices.
 
+# 6. Reference
+
+* Macdonald, L. (2024). Designing for Location Dependence. Designforlocation.org. https://designforlocation.org/
+* Terrenghi, L., Hilliges, O., & Butz, A. (2007). Kitchen stories: Sharing recipes with the Living Cookbook. Personal and Ubiquitous * * Computing, 11, 409–414. https://doi.org/10.1007/s00779-006-0096-2
+* Isaku, T., & Iba, T. (2015). Creative CoCooking patterns: A pattern language for creative collaborative cooking. In EuroPLoP '15: * Proceedings of the 20th European Conference on Pattern Languages of Programs (pp. 1–17). https://doi.org/10.1145/2855321.2855366
+* Morag Yaar, N., Sadka, O., Shatil, I., Aharonson, M., Efrima, B., Barda, T., Hayat, M., Zuckerman, O., & Erel, H. (2024). Kitchef: A TUI for ParentChild Cooking Together. Extended Abstracts of the 2024 CHI Conference on Human Factors in Computing Systems, 1–7.
+https://doi.org/10.1145/3613905.3650970
+* Yuru Huang, Liyi Xu, You Zhou, Qiongyan Chen, Zhiqing Wu, Li Feng,
+and Mingming Fan. 2024. Toward Leveraging Augmented Reality (AR) for
+Enhancing Remote Intergenerational Communication in Cooking Scenarios. In
+Proceedings of the Eleventh International Symposium of Chinese CHI (CHCHI '23).
+Association for Computing Machinery, New York, NY, USA, 491–496.
+https://doi.org/10.1145/3629606.3629658
+
+
+
+
+‌
+
+
 
  
